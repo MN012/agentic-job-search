@@ -1,0 +1,7 @@
+.venv/
+archive/
+__pycache__/
+.env
+archive.zip
+.DS_Store
+.vscode/
