@@ -1,0 +1,11 @@
+query_id,query,type
+q01,machine learning intern,keyword
+q02,software engineer intern python,keyword
+q03,entry level data scientist remote,filter
+q04,backend engineer java internship,keyword
+q05,internship building llm or nlp models,semantic
+q06,junior role training computer vision models,semantic
+q07,new grad job working on recommendation systems,semantic
+q08,data analyst entry level sql dashboards,keyword
+q09,remote software internship paying over 30 dollars an hour,filter
+q10,role for a student who knows pytorch and wants research experience,semantic
